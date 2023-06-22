@@ -25,13 +25,6 @@ def preprocessing():
     except Exception as e:
         print(e)
 
-    # Read toolspecific data
-    px = "ta"
-    tixi_h.registerNamespace("http://www.cpacs.de/toolA",px)
-
-    base_xPath = f"/cpacs/toolspecific/tool[name='ToolA']/{px}:toolA/"
-    toolSettings["writeLogEntry"] = tixi_h.getBooleanElement(base_xPath+f"{px}:settings/{px}:writeLogEntry")
-
 
 
 def compute():
@@ -41,8 +34,10 @@ def compute():
 
 def postprocessing():
 
+    writeLogEntry = True
+
     # Add provenance information
-    if toolSettings["writeLogEntry"]:
+    if writeLogEntry:
 
         # Current version of the dataset:
         version = tixi_h.getTextElement("/cpacs/header/version")
@@ -66,11 +61,6 @@ def postprocessing():
 def main():
 
     print('========= Welcome to ToolA =========')
-
-    global toolSettings
-    toolSettings = {
-        "writeLogEntry": None,
-    }
 
     preprocessing()
     compute()
