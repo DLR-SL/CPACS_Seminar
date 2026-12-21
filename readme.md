@@ -20,7 +20,7 @@ If this does not work:
 | `Notebooks/05_ToolIntegration` | Wrapping a simple aerodynamics tool around a CPACS file |
 | `Notebooks/Developer` | Developer notes (XML namespaces) |
 | `ToolIntegration` | Dummy tools and RCE workflows |
-| `HowTos`, `Presentation` | Slides and how-tos |
+| `Presentation` | Slides |
 
 The notebooks are tested with TiGL 3.5.0 and TiXI 3.3.2 from conda-forge. `Notebooks/helpers.py` contains a display helper and a fix for the 3D viewer of pythonocc-core 7.9.3.
 
@@ -65,9 +65,6 @@ git reset --hard origin/master
   - [GitHub repository](https://github.com/DLR-SL/CPACS)
   - [Documentation](https://cpacs.de/pages/documentation.html)
 
-### Open source XSD viewer
-- [XSDDiagram](http://regis.cosnier.free.fr/?page=XSDDiagram)
-- [GitHub](https://github.com/dgis/xsddiagram)
 
 ### TiXI and TiGL links
 
