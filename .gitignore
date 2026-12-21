@@ -1,5 +1,12 @@
 .ipynb_checkpoints
+# pixi environments
+.pixi/
+
+# Office lock files
+~$*
+
 # files written by the notebooks
+airportData_out.xml
 D150_v30_modified.xml
 ex1.igs
 Notebooks/04_LoadApplicationPoints/output.xml
