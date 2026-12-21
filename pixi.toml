@@ -1,0 +1,32 @@
+[workspace]
+name = "cpacs-seminar"
+description = "Jupyter notebooks introducing CPACS, TiXI and TiGL"
+channels = ["conda-forge"]
+platforms = ["linux-64", "win-64", "osx-64", "osx-arm64"]
+
+[dependencies]
+python = "3.12.*"
+tigl = "3.5.0.*"
+tixi = "3.3.2.*"
+numpy = "*"
+lxml = "*"
+matplotlib = "*"
+pandas = "*"
+plotly = "*"
+pythreejs = "*"
+svgwrite = "*"
+jupyterlab = "*"
+
+[tasks]
+lab = { cmd = "jupyter lab", description = "Start JupyterLab with the notebooks" }
+
+[feature.test.dependencies]
+pytest = "*"
+nbclient = "*"
+ipykernel = "*"
+
+[feature.test.tasks]
+test = { cmd = "pytest", description = "Run all notebooks and the tool integration tests" }
+
+[environments]
+test = ["test"]

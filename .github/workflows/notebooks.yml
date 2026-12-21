@@ -1,0 +1,40 @@
+name: Notebooks
+
+on:
+  push:
+  pull_request:
+    branches: [master]
+  schedule:
+    - cron: "17 5 * * 1"   # weekly, catches breaking TiGL/TiXI/pythonocc updates
+  workflow_dispatch:
+
+jobs:
+  pixi:
+    name: pixi (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: prefix-dev/setup-pixi@v0.11.4
+        with:
+          environments: test
+          locked: true
+      - run: pixi run -e test test -rs
+
+  conda:
+    # environment.yml is used by Binder and conda users, check that it still works
+    name: environment.yml (unpinned)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: mamba-org/setup-micromamba@v3
+        with:
+          environment-file: environment.yml
+          create-args: nbclient ipykernel
+      - run: pytest -rs
