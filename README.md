@@ -3,7 +3,7 @@
 [![Notebooks](https://github.com/DLR-SL/CPACS_Seminar/actions/workflows/notebooks.yml/badge.svg)](https://github.com/DLR-SL/CPACS_Seminar/actions/workflows/notebooks.yml)
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/DLR-SL/CPACS_Seminar/HEAD)
 
-Hands-on material for working with [CPACS](https://cpacs.de): [Jupyter notebooks](https://jupyter.org/) that show
+Hands-on material for working with [CPACS](https://dlr-sl.github.io/cpacs-website/): [Jupyter notebooks](https://jupyter.org/) that show
 how to read and write CPACS files with [TiXI](https://github.com/DLR-SC/tixi), how to build and evaluate the geometry
 with [TiGL](https://github.com/DLR-SC/tigl), and how to integrate a tool into a CPACS-based process.
 
@@ -86,9 +86,9 @@ git reset --hard origin/master
 ## Helpful material
 
 ### CPACS
-- [Download](https://cpacs.de/pages/download.html)
+- [Download](https://dlr-sl.github.io/cpacs-website/pages/get-cpacs.html)
 - [GitHub repository](https://github.com/DLR-SL/CPACS)
-- [Documentation](https://cpacs.de/pages/documentation.html)
+- [Documentation](https://dlr-sl.github.io/cpacs-website/pages/documentation.html)
 
 ### TiXI
 - [GitHub repository](https://github.com/DLR-SC/tixi) and [releases](https://github.com/DLR-SC/tixi/wiki/Downloads)
