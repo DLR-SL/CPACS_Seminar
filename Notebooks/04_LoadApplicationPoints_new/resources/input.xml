@@ -982,18 +982,19 @@
                         <loadReferenceLine>
                             <loadReferencePoint>
                                 <eta>0.0</eta>
-                                <xsi>0.3</xsi>
-                                <referenceUID>D150_iLOADS_W1_CompSeg1</referenceUID>
-                            </loadReferencePoint>
-                            <loadReferencePoint>
-                                <eta>0.12</eta>
-                                <xsi>0.3</xsi>
+                                <xsi>0.33</xsi>
                                 <relHeight>0.5</relHeight>
                                 <referenceUID>D150_iLOADS_W1_CompSeg1</referenceUID>
                             </loadReferencePoint>
                             <loadReferencePoint>
-                                <eta>1.</eta>
-                                <xsi>0.4</xsi>
+                                <eta>0.104</eta>
+                                <xsi>0.33</xsi>
+                                <relHeight>0.5</relHeight>
+                                <referenceUID>D150_iLOADS_W1_CompSeg1</referenceUID>
+                            </loadReferencePoint>
+                            <loadReferencePoint>
+                                <eta>1.0</eta>
+                                <xsi>0.46</xsi>
                                 <relHeight>0.5</relHeight>
                                 <referenceUID>D150_iLOADS_W1_CompSeg1</referenceUID>
                             </loadReferencePoint>
