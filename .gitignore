@@ -1,9 +1,21 @@
 .ipynb_checkpoints
+# files written by the notebooks
 D150_v30_modified.xml
 ex1.igs
-Notebooks/LoadApplicationPoints/output.xml
-Notebooks/Wing/wing.xml
-Notebooks/Wing/wing_modified.xml
+Notebooks/04_LoadApplicationPoints/output.xml
+Notebooks/03_Wing/wing.xml
+Notebooks/03_Wing/wing_modified.xml
+D250-TF-2040_NEW.xml
+Exact_turbofan_out_module_1.xml
+Exact_turbofan_out_module_2.xml
+my_awesome_aircraft.xml
+myConfig.igs
+myFuselage.step
+myWing.brep
+myfuelTank.igs
+Notebooks/05_ToolIntegration/cpacsIO/cpacs_out.xml
+# not distributed, download from the EXACT teamsite
+D250-TPLH2-MHEP-2040.xml
 
 # Created by https://www.toptal.com/developers/gitignore/api/jupyternotebooks,python
 # Edit at https://www.toptal.com/developers/gitignore?templates=jupyternotebooks,python

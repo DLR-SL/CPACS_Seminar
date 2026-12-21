@@ -1,24 +1,16 @@
 name: cpacsSeminar
 channels:
-  - dlr-sc
   - conda-forge
 dependencies:
-  - python=3.10
+  - python=3.12
+  - tigl=3.5.0
+  - tixi=3.3.2
   - numpy
-  - tixi3
-  - tigl3
   - lxml
   - matplotlib
-  - pytest
-  - pythreejs=2.4.2
-  - jupyter
-  - ipydatawidgets=4.3.2
-  - ipykernel=6.21.2
-  - ipython=8.12.0 
-  - ipywidgets=7.7.2
-  - jupyter=1.0.0
-  - jupyterlab=3.6.1
-  - jupyterlab_widgets=1.1.1
-  - jupyter-dash
-  - notebook=6.5.2
+  - pandas
   - plotly
+  - pythreejs
+  - svgwrite
+  - pytest
+  - jupyterlab
