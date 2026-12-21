@@ -1,13 +1,14 @@
 name: cpacsWorkshop
 channels:
   - conda-forge
-  - dlr-sc
 dependencies:
-  - python
-  - tigl3==3.5.0rc1
-  - matplotlib 
+  - python=3.12
+  - tigl=3.5.0
+  - tixi=3.3.2
+  - numpy
+  - matplotlib
+  - pandas
+  - plotly
   - pythreejs
   - svgwrite
   - jupyterlab
-  - pandas
-  
